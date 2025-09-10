@@ -1,4 +1,4 @@
-#### 3. **Configuration**
+####**Configuration**
 ```markdown
 # Configuration
 
